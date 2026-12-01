@@ -24,17 +24,15 @@ retain their paper background in both GitHub themes.
 
 ### response-workflow.png
 
-Added on 2026-10-24 using built-in image generation, then two built-in image
-edits to clarify the permission branches and make the tool-result connector
-continuous. Visually checked the final labels and arrow directions. The figure
-describes the configured response flow, not a fresh runtime or packet capture.
-Existing architecture, setup and verification illustrations are retained.
+Generated with built-in image generation and visually checked for accurate
+labels and arrow directions. The figure describes the configured response flow,
+not a fresh runtime or packet capture.
 
 The figure highlights the OpenAI-compatible data contract: streaming JSON
 deltas, non-streaming messages, content, structured tool calls, permission
-checks and the tool-result loop. Text and tool calls can coexist in one turn.
-Protocol references are in the detailed guide. Full generation and correction
-prompts are preserved in [response-workflow-prompts.md](response-workflow-prompts.md).
+checks, and the tool-result loop. Text and tool calls can coexist in one turn.
+Protocol references are in the detailed guide, and the standalone generation
+prompt is in [response-workflow-prompts.md](response-workflow-prompts.md).
 
 ### local-inference.png
 
@@ -42,9 +40,7 @@ Scientific architecture infographic for GitHub documentation. Landscape 3:2, cri
 
 ### setup-stack.png
 
-Scientific architecture infographic for GitHub documentation. Landscape 3:2, crisp legible typography and generous whitespace. Use this palette: warm paper #faf8f4, near-black ink #201d18, muted text #5d574c, hairline borders #e3ded2, sparse teal #14584d for arrows and meaningful emphasis. Fraunces-like serif title, Hanken Grotesk-like sans labels. Flat surfaces, tiny corner radii, no shadows, no gradients, no emoji, no decorative numbering. Use recognisable monochrome technology logos where appropriate plus restrained line icons. All labels must be accurate and legible. Title: 'Setup and technology stack'. Two stacked horizontal lanes. Upper lane title 'Preparation · make setup': 'Capacity checks' → 'Homebrew installs' → 'Ollama service' → 'Pull base model' → 'Configure derived model'. Under capacity 'Apple Silicon · RAM · disk'; under Homebrew show monochrome Homebrew mug and 'Copilot CLI · Ollama · jq', with the GitHub Copilot product mark from 'local-inference.png' beside 'Copilot CLI'; under model pull 'qwen3.5:4b'; under derived model 'num_ctx = 32768'. Lower lane title 'Local state': Three separated storage objects with line icons: 'Model weights + manifests' with '~/.ollama/models/'; 'Isolated Copilot state' with '~/.copilot-local-offline/' and 'mode 0700'; 'Login service' with 'Homebrew LaunchAgent'. Show a thin connector from model stages to model storage, from Homebrew installs to isolated Copilot state, from Ollama service to Login service. Footer 'Derived model reuses the base weight blobs'. No databases, dashboards, browser frameworks, Docker or cloud runtime. Use wide boxes and concise text.
-
-Final setup-stack generation added: IMPORTANT: Local state is an inventory, not a flow. Draw NO connectors or arrows between the preparation lane and the local state lane. Only connect the five preparation boxes left to right. Separate lanes with whitespace.
+Scientific architecture infographic for GitHub documentation. Landscape 3:2, crisp legible typography and generous whitespace. Use this palette: warm paper #faf8f4, near-black ink #201d18, muted text #5d574c, hairline borders #e3ded2, sparse teal #14584d for arrows and meaningful emphasis. Fraunces-like serif title, Hanken Grotesk-like sans labels. Flat surfaces, tiny corner radii, no shadows, no gradients, no emoji, no decorative numbering. Use recognisable monochrome technology logos where appropriate plus restrained line icons. All labels must be accurate and legible. Title: 'Setup and technology stack'. Two stacked horizontal lanes. Upper lane title 'Preparation · make setup': 'Capacity checks' → 'Homebrew installs' → 'Ollama service' → 'Pull base model' → 'Configure derived model'. Under capacity 'Apple Silicon · RAM · disk'; under Homebrew show monochrome Homebrew mug and 'Copilot CLI · Ollama · jq', with the GitHub Copilot product mark from 'local-inference.png' beside 'Copilot CLI'; under model pull 'qwen3.5:4b'; under derived model 'num_ctx = 32768'. Lower lane title 'Local state': Three separated storage objects with line icons: 'Model weights + manifests' with '~/.ollama/models/'; 'Isolated Copilot state' with '~/.copilot-local-offline/' and 'mode 0700'; 'Login service' with 'Homebrew LaunchAgent'. Local state is an inventory, not a flow; draw no connectors or arrows between the preparation lane and the local state lane; only connect the five preparation boxes left to right; separate lanes with whitespace. Footer 'Derived model reuses the base weight blobs'. No databases, dashboards, browser frameworks, Docker or cloud runtime. Use wide boxes and concise text.
 
 ### quality-harness.png
 
