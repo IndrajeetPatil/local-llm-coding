@@ -9,9 +9,10 @@ it does not send requests to OpenAI.
 
 The default model is `qwen3.5:4b`, a 4.5B-parameter NVFP4 model of
 about 4.0 GB with tool-calling, thinking, and streaming support. It is a
-practical starting point for an 8 GiB Apple Silicon Mac. Model weights, inference buffers, context caches,
-macOS, and other apps share memory, so the download size is not the total RAM
-requirement. Close heavy applications if the machine starts swapping.
+practical starting point for an 8 GiB Apple Silicon Mac. Model weights,
+inference buffers, context caches, macOS, and other apps share memory, so the
+download size is not the total RAM requirement. Close heavy applications if the
+machine starts swapping.
 
 The 9B model, about 6.6 GB, is an option for Macs with at least 16 GiB of
 unified memory. See [the validation record](validation.md) for the configuration
@@ -336,7 +337,8 @@ not comprehensive model quality or network-isolation guarantees.
 ## References
 
 - [GitHub: Using your own LLM models in Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)
-- Installed CLI references: `copilot help providers`, `copilot help environment`, `copilot help permissions`
+- Installed CLI references: `copilot help providers`,
+  `copilot help environment`, `copilot help permissions`
 - [Ollama: OpenAI compatibility and context configuration](https://docs.ollama.com/api/openai-compatibility)
 - [Ollama: Context length](https://docs.ollama.com/context-length)
 - [Ollama model library: Qwen3.5](https://ollama.com/library/qwen3.5)
