@@ -114,8 +114,8 @@ explicitly asked; they only work on an Apple Silicon Mac. `make status` and
   suppressing them.
 
 - Keep tool versions that CI and prek share in step: zizmor in `security.yml`
-  and `prek.toml`, and conventional-pre-commit and its commit types in
-  `conventional-commits.yml` and `prek.toml`.
+  and `prek.toml`. `conventional-commits.yml` delegates directly to the
+  `conventional-pre-commit` hook in `prek.toml`.
 
 ## Learn from mistakes
 
