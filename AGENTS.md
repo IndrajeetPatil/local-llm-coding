@@ -22,7 +22,7 @@ Copilot file-tool call. See [README.md](README.md) for an overview and
 | `overrides/` | Site template overrides |
 | `pyproject.toml`, `uv.lock` | Docs-only uv project that installs Zensical |
 | `lychee.toml` | Link-check settings for the CI link check |
-| `hextools/` | Artwork and R scripts that render the hex sticker and the social preview card |
+| `hextools/` | Artwork and scripts that render the hex sticker (`sticker.py`, a uv script) and the social preview card (`social-card.R`) |
 | `.github/workflows/` | CI workflows: checks on pull requests, docs deployment from `main` |
 | `.github/zizmor.yml` | zizmor policy for the workflow audit |
 | `.github/dependabot.yml` | Dependabot updates for GitHub Actions |
