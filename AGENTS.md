@@ -27,6 +27,7 @@ Copilot file-tool call. See [README.md](README.md) for an overview and
 | `.github/zizmor.yml` | zizmor policy for the workflow audit |
 | `.github/dependabot.yml` | Dependabot updates for GitHub Actions |
 | `prek.toml` | Git hooks |
+| `tombi.toml`, `.ryl.toml` | Tombi (TOML) and ryl (YAML) settings for the formatting hooks |
 
 ## Commands
 
@@ -50,6 +51,10 @@ explicitly asked; they only work on an Apple Silicon Mac. `make status` and
   checks the current state first and prints `[SKIP]` when nothing is needed.
   Use the existing `INFO`, `OK`, `SKIP`, `WARN`, and `FAIL` prefixes, and
   send failures to stderr with a non-zero exit.
+
+- Lists sit one entry per line. Tombi (`tombi.toml`) formats TOML and keeps
+  an array expanded when its last item has a trailing comma; ryl
+  (`.ryl.toml`) forbids YAML flow sequences and mappings such as `[main]`.
 
 - Install command-line tools through the `Brewfile`, not ad hoc
   `brew install` calls.
