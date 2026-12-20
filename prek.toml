@@ -90,6 +90,18 @@ rev = "83d9cd684c87d95d656c1458ef04895a7f1cbd8e" # frozen: v8.30.1
 id = "gitleaks"
 
 [[repos]]
+repo = "local"
+
+# Installs the pinned `gh actions-lock` extension when it is missing.
+[[repos.hooks]]
+id = "actions-lock-verify"
+name = "actions.lock matches workflow dependencies"
+language = "system"
+entry = "bash scripts/actions-lock.sh --verify"
+files = "^\\.github/workflows/"
+pass_filenames = false
+
+[[repos]]
 repo = "builtin"
 
 [[repos.hooks]]
