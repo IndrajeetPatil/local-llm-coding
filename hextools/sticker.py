@@ -114,12 +114,14 @@ def main() -> None:
     mpl.use("agg")
     fig = plt.figure(figsize=(WIDTH, HEIGHT), dpi=DPI)
     left = (WIDTH - BLEED - PANEL_WIDTH) / 2
-    ax = fig.add_axes((
-        left / WIDTH,
-        -BLEED / HEIGHT,
-        PANEL_WIDTH / WIDTH,
-        PANEL_HEIGHT / HEIGHT,
-    ))
+    ax = fig.add_axes(
+        (
+            left / WIDTH,
+            -BLEED / HEIGHT,
+            PANEL_WIDTH / WIDTH,
+            PANEL_HEIGHT / HEIGHT,
+        )
+    )
     ax.set_xlim(1 - math.sqrt(3) / 2 * MARGIN, 1 + math.sqrt(3) / 2 * MARGIN)
     ax.set_ylim(1 - MARGIN, 1 + MARGIN)
     ax.set_axis_off()
