@@ -87,7 +87,8 @@ COPILOT_LOCAL = env \
 
 .PHONY: help setup check-macos check-brew check-capacity prepare-copilot-home \
 	install-tools start-ollama pull-model configure-model start stop status \
-	check-config check-state verify verify-ollama verify-copilot docs docs-serve
+	check-config check-state verify verify-ollama verify-copilot docs docs-serve \
+	actions-lock actions-lock-verify
 
 help:
 	@printf '\n$(BOLD)Local Ollama + GitHub Copilot CLI$(RESET)\n'
@@ -103,6 +104,8 @@ help:
 		'verify' 'Test inference and Copilot tool execution' \
 		'docs' 'Build the documentation site into site/, failing on any warning' \
 		'docs-serve' 'Preview the documentation site at http://localhost:8000' \
+		'actions-lock' 'Regenerate and verify .github/workflows/actions.lock' \
+		'actions-lock-verify' 'Verify .github/workflows/actions.lock' \
 		'help' 'Show this help'
 	@printf '\n$(BOLD)Overrides$(RESET)\n'
 	@printf '  MODEL=%s OLLAMA_URL=%s\n' \
@@ -344,3 +347,9 @@ docs:
 
 docs-serve:
 	uv run --locked zensical serve --open
+
+actions-lock:
+	bash scripts/actions-lock.sh
+
+actions-lock-verify:
+	bash scripts/actions-lock.sh --verify

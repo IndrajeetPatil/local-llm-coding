@@ -98,7 +98,8 @@ explicitly asked; they only work on an Apple Silicon Mac. `make status` and
 - Pin every action and reusable workflow (including `IndrajeetPatil/workflows`)
   to a full commit SHA with its most specific release in an inline comment
   (`# vX.Y.Z`), with no `@main` or sliding-tag exceptions. `.github/zizmor.yml`
-  enforces `"*": hash-pin`.
+  enforces `"*": hash-pin`. Keep `.github/workflows/actions.lock` in sync by
+  running `make actions-lock` after any `uses:` change.
 
 - Default `GITHUB_TOKEN` to `contents: read` at the workflow level, and grant
   write scopes only to the job that needs them, with a comment saying why.
