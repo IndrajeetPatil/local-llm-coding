@@ -16,4 +16,4 @@ concurrency:
 
 jobs:
   prek:
-    uses: IndrajeetPatil/workflows/.github/workflows/prek.yml@62b148128f153a9ee8d1c16237d894f2fe19ef28 # v3.2.0
+    uses: IndrajeetPatil/workflows/.github/workflows/prek.yml@e173f40102fc292ee5ea5a19a2e89276eb37553c # v4.0.0

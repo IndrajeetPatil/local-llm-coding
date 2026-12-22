@@ -134,12 +134,14 @@ id = "gitleaks"
 [[repos]]
 repo = "local"
 
-# Installs the pinned `gh actions-lock` extension when it is missing.
+# Installs the pinned, checksum-verified `gh actions-lock` extension when it
+# is missing. The offline check needs no GitHub token; the actions-lock job in
+# security.yml verifies the pins online.
 [[repos.hooks]]
 id = "actions-lock-verify"
-name = "actions.lock matches workflow dependencies"
+name = "actions.lock covers workflow dependencies"
 language = "system"
-entry = "bash scripts/actions-lock.sh --verify"
+entry = "bash scripts/actions-lock.sh --verify-local"
 files = "^\\.github/workflows/"
 pass_filenames = false
 
